@@ -21,7 +21,7 @@ STATES = [
         'risks': ['Hurricanes and tropical storms', 'Tornadoes', 'Flooding and storm surge', 'Sinkholes'],
         'image': 'EF2 damage to a manufactured home in Sarasota Colony, Florida, along Fishermans Lane, in October 2024.jpg',
         'caption': 'Tornado damage to a manufactured home in Sarasota County, October 2024',
-        'intro': 'Florida has more mobile homes than any other state, and it is also the hardest place in the country to insure one. Hurricane exposure, a shrinking list of private insurers and high flood risk make shopping carefully more important here than anywhere else.',
+        'intro': 'Florida has more mobile homes than any other state, and it is also one of the hardest places in the country to insure one. Hurricane exposure, a shrinking list of private insurers and high flood risk make shopping carefully more important here than anywhere else.',
         'different': [
             'Most Florida mobile home policies carry a separate <b>hurricane deductible</b> expressed as a percentage of the dwelling limit, rather than a flat dollar amount. At Citizens, the hurricane deductible applies once per calendar year, and other losses use an all-other-perils deductible.',
             'Many Florida policies value the home at <b>actual cash value</b>. Citizens&rsquo; mobile home policies insure the dwelling at ACV and let owners raise Coverage A to between 100% and 150% of the estimated ACV, which matters if the home is a total loss.',

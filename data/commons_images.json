@@ -110,12 +110,13 @@
   "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mobile_home_park%2C_Orange_County.jpg/1280px-Mobile_home_park%2C_Orange_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "Mountain View Estates - Manufactured Home Community - Laramie - Wyoming.jpg": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mountain_View_Estates_-_Manufactured_Home_Community_-_Laramie_-_Wyoming.jpg/1280px-Mountain_View_Estates_-_Manufactured_Home_Community_-_Laramie_-_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1200,
-  "h": 806,
+  "src": "/assets/img/mountain-view-estates-manufactured-home-community-laramie-wyoming.webp",
+  "w": 1100,
+  "h": 739,
   "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_Estates_-_Manufactured_Home_Community_-_Laramie_-_Wyoming.jpg",
   "artist": "Tony Webster",
   "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0"
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mountain_View_Estates_-_Manufactured_Home_Community_-_Laramie_-_Wyoming.jpg/1280px-Mountain_View_Estates_-_Manufactured_Home_Community_-_Laramie_-_Wyoming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  }
 }
