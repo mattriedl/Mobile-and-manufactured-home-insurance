@@ -293,7 +293,7 @@ STATES = [
         'kw': 'manufactured home insurance colorado',
         'regulator': ('Colorado Division of Insurance', 'https://doi.colorado.gov/'),
         'help': ('Colorado DOI consumer services', 'https://doi.colorado.gov/'),
-        'residual': [('Colorado FAIR Plan', 'https://doi.colorado.gov/',
+        'residual': [('Colorado FAIR Plan', 'https://www.coloradofairplan.com/',
                       'Created by state law in 2023 to provide basic property coverage for owners who can&rsquo;t get it in the private market. Ask your agent or the Division of Insurance about eligibility.')],
         'risks': ['Hail', 'Wildfire', 'High winds along the Front Range', 'Heavy snow'],
         'image': 'Mountain View Estates - Manufactured Home Community - Laramie - Wyoming.jpg', 'caption': 'Manufactured homes on the high plains (for illustration)',
@@ -306,6 +306,9 @@ STATES = [
         'extra_sources': [],
     },
 ]
+
+from .states_more import MORE
+STATES += MORE
 
 # All 50 states for the directory; those without a page yet are listed as coming soon.
 ALL_STATES = ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware', 'Florida', 'Georgia', 'Hawaii',

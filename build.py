@@ -237,9 +237,10 @@ DISCLAIMER = ('<p class="disclaim"><b>Independent information, not advice.</b> W
 
 def sidebar(current):
     gl = ''.join(f'<li><a href="{g["path"]}">{e(g["nav"])}</a></li>' for g in guides.GUIDES if g['path'] != current)
-    sl = ''.join(f'<li><a href="/states/{s["slug"]}/">{e(s["name"])}</a></li>' for s in states.STATES if f'/states/{s["slug"]}/' != current)
+    top = sorted(states.STATES, key=lambda s: -s['mh'])[:12]
+    sl = ''.join(f'<li><a href="/states/{s["slug"]}/">{e(s["name"])}</a></li>' for s in top if f'/states/{s["slug"]}/' != current)
     return (f'<aside><div class="box"><h4>Guides</h4><ul>{gl}</ul></div>'
-            f'<div class="box sticky"><h4>Mobile home insurance by state</h4><ul>{sl}<li><a href="/states/"><b>All 50 states &rarr;</b></a></li></ul></div></aside>')
+            f'<div class="box sticky"><h4>States with the most mobile homes</h4><ul>{sl}<li><a href="/states/"><b>All 50 states &rarr;</b></a></li></ul></div></aside>')
 
 
 def render_article(p, kind):
