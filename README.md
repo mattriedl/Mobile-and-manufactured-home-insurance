@@ -13,6 +13,10 @@ Content lives in `content/` as Python dicts:
 - `content/states.py` - state data and the state page template; `ALL_STATES` drives the directory ("coming soon" until a state has a page)
 - `content/pages.py` - home, directories, about, editorial policy, disclaimer, contact, privacy
 
+Blog: metadata in `data/blog_articles.json`, bodies in `data/blog_content/<slug>.html`, rules in `docs/blog/WRITING-GUIDE.md`, topic backlog in `docs/blog/topics.md`. Check an article with `python3 tools/blog_check.py <slug>`; add photos with `python3 tools/commons_images.py search|add`. A scheduled task publishes a new article every other day.
+
+Each page keeps its last-modified date (sitemap and "Updated" line) until its content changes; dates are stored in `data/lastmod.json`.
+
 Photos are from Wikimedia Commons, self-hosted as WebP in `public/assets/img/`; credits and licenses are in `data/commons_images.json` and printed under every photo.
 
 ## Preview / deploy

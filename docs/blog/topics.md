@@ -1,0 +1,31 @@
+# Mobile Home Insurance Guide blog topics
+
+Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advertiser cost per click (OpenSEO, Nov 2026).
+
+## Published
+| Date | Slug | Primary keyword | Volume / KD (cluster) |
+|---|---|---|---|
+| 2026-11-30 | mobile-home-tie-downs | mobile home tie downs | 2,400 / 0 (mobile home anchors 3,600 / 0; mobile home anchors and tie downs 720 / 0; double wide mobile home tie downs 50 / 0; how to install tie downs on a mobile home 40 / 0; how many tie-downs are required for a mobile home 30 / 0; mobile home tie-downs for concrete 30 / 0) |
+
+## Backlog
+| Topic | Seed / primary keyword | Notes |
+|---|---|---|
+| How to winterize a mobile home | how to winterize a mobile home | 260 / 0 (winterize mobile home 210 / 0, CPC $9; how to winterize a vacant mobile home 40 / 0). Seasonal: publish by early December. Tie to frozen-pipe claims and vacancy clauses |
+| Mobile home roof repair | mobile home roof repair | 1,600 / 0, CPC $26.58 (fixing mobile home roof 1,600 / 0; mobile home roof repairs leaks 170 / 0; mobile home roof repair companies 110 / 0, CPC $83.66). Link to roof claims and roof age in insurance |
+| Mobile home roof replacement cost | mobile home roof replacement cost | 1,000 / 2, CPC $15.98 (single-wide 260 / 0; double-wide 210 / 0; roof replacement mobile home 590 / 0). Cost factors only unless a credible price source exists |
+| Mobile home roof over | mobile home roof over | 720 / 0, CPC $14.74 (roof over kits 590 / 0; single wide roof over 320 / 0; metal roof over kits 140 / 0) |
+| Metal roof for a mobile home | metal roof for mobile homes | 1,600 / 0, CPC $12.39 (tin roof for mobile home 1,600 / 0; how to install a metal roof on a mobile home 170 / 0) |
+| Mobile home leveling | mobile home leveling | 1,900 / 0, CPC $29.23. Signs a home needs releveling, piers, tie-down re-tensioning |
+| Mobile home foundation types | mobile home foundation types | 390 / 0, CPC $22.15 (permanent mobile home foundation 880 / 0; mobile home slab foundation 390 / 0; mobile home piers 320 / 0). Real vs personal property, NFIP |
+| Mobile home underbelly repair | mobile home underbelly repair | 390 / 0, CPC $16.68. Water leaks, pests, insulation; insurance wear-and-tear exclusion |
+| FHA loan for a mobile home | fha loan for mobile home | 14,800 / 12, CPC $8.80 (fha loan mobile home requirements 590 / 10; can you buy a mobile home with fha loan 320 / 0). Use HUD/FHA Title I and Title II sources |
+| Chattel loans for mobile homes | chattel loans for mobile homes | 2,400 / 5, CPC $7.73 (loans for mobile homes in parks 1,000 / 0; mobile home loans on leased land 170 / 0). CFPB sources |
+| Home equity loan on a mobile home | home equity loan mobile home | 720 / 0, CPC $44.28 (can you get an equity loan on a mobile home 210 / 0; refinancing a mobile home loan 210, CPC $33) |
+| VA loan for a mobile home | va loan for a mobile home | 2,900 / 0, CPC $15.77 (va loan mobile home financing 2,900 / 13). VA sources |
+| How to buy a mobile home | how to buy a mobile home | 1,300 / 0 (how does buying a mobile home work 140 / 0; steps to buy a mobile home 50 / 1) |
+| Do mobile homes depreciate? | do mobile homes depreciate | 720 / 8 (are mobile homes a good investment 1,000 / 5). Link to ACV vs replacement cost |
+| Mobile home skirting and underpinning | mobile home underpinning | 4,400 / 0. Wind damage, pests, frozen pipes, insurance |
+| Hurricane preparation for mobile homes | mobile home hurricane preparation | Seasonal: publish April-May. NWS/FEMA sources; hurricane deductibles |
+| Tornado safety in a mobile home | mobile home tornado safety | Seasonal: publish February-March. NWS guidance |
+| Moving a mobile home | moving a mobile home | Trip/transit coverage, permits, re-installation |
+| Filing a mobile home insurance claim | mobile home insurance claim | Steps, documentation, ACV disputes, state complaint process |

@@ -6,6 +6,7 @@ on every push to main (see wrangler.jsonc). Page content lives in content/*.py a
     python3 build.py            # build the site
     python3 tools/check.py      # links, titles, descriptions, headings
 """
+import hashlib
 import html
 import json
 import os
@@ -24,7 +25,13 @@ CONTACT_EMAIL = 'contact@mobilehomeinsuranceguide.com'
 ANALYTICS_ID = ''     # GA4 measurement ID, e.g. G-XXXXXXX. Empty = no analytics tag.
 GTM_ID = ''           # Google Tag Manager container ID, e.g. GTM-XXXXXXX
 ADSENSE_CLIENT = ''   # ca-pub-XXXXXXXXXXXXXXXX once AdSense is approved. Empty = ad slots render nothing.
-UPDATED = date.today().isoformat()
+TODAY = date.today().isoformat()
+# Each page keeps its last-modified date until its content changes (data/lastmod.json), so the sitemap
+# and 'Updated' lines only move when a page really changes.
+LASTMOD_ISO, LASTMOD_HUMAN = '__LASTMOD_ISO__', '__LASTMOD_HUMAN__'
+LASTMOD_FILE = os.path.join(ROOT, 'data', 'lastmod.json')
+LASTMOD = json.load(open(LASTMOD_FILE)) if os.path.exists(LASTMOD_FILE) else {}
+PAGE_DATES = {}
 
 IMAGES = json.load(open(os.path.join(ROOT, 'data', 'commons_images.json')))
 
@@ -153,7 +160,7 @@ LOGO = ('<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rec
         '<rect x="7" y="15.5" width="6" height="5" rx="1" fill="#163b57"/><rect x="19" y="15.5" width="5" height="9.5" fill="#163b57"/>'
         '<path d="M5 28h22" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>')
 
-NAV = [('States', '/states/'), ('Guides', '/guides/'), ('Costs', '/costs/how-much-is-mobile-home-insurance/'), ('About', '/about/')]
+NAV = [('States', '/states/'), ('Guides', '/guides/'), ('Blog', '/blog/'), ('Costs', '/costs/how-much-is-mobile-home-insurance/'), ('About', '/about/')]
 
 
 def head(title, desc, path, extra='', og_type='article', image=None):
@@ -201,7 +208,7 @@ def footer():
             '<li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>'
             '</div><div class="legal">Information on this site is general and educational. It is not insurance, legal or financial advice, and we do not sell insurance. '
             'Coverage, eligibility and prices vary by insurer and state; confirm details with a licensed agent or your state insurance department. '
-            f'&copy; {date.today().year} {SITE_NAME}.</div></div></footer>')
+            f'&copy; {SITE_NAME}.</div></div></footer>')
 
 
 def ad_slot(name):
@@ -246,11 +253,16 @@ def sidebar(current):
 def render_article(p, kind):
     """p: dict with path,title,desc,h1,deck,sections[(id,h2,html)],faq[(q,a)],sources[(name,url)],image,caption,crumbs,related."""
     nav, crumb_ld = crumbs(p['crumbs'])
+    if p.get('body') is not None:   # blog article: sections come from the body's <h2 id="..."> headings
+        p = dict(p, sections=[(sid, strip_tags(h), None) for sid, h in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', p['body'], re.S)])
     toc = ''.join(f'<li><a href="#{sid}">{e(h)}</a></li>' for sid, h, _ in p['sections'])
     if p.get('faq'):
         toc += '<li><a href="#faq">Frequently asked questions</a></li>'
     body = ''
-    for i, (sid, h, content) in enumerate(p['sections']):
+    if p.get('body') is not None:
+        parts = re.split(r'(?=<h2 id=)', p['body'])
+        body = ''.join(part + (ad_slot('mid') if i == 2 else '') for i, part in enumerate(parts))
+    for i, (sid, h, content) in enumerate(p['sections'] if p.get('body') is None else []):
         body += f'<h2 id="{sid}">{e(h)}</h2>{content}'
         if i == 1:
             body += ad_slot('mid')
@@ -273,13 +285,14 @@ def render_article(p, kind):
                 cards += f'<a class="card" href="{path}"><h3>{e(t[0])}</h3><p>{e(t[1])}</p><span class="go">Read guide &rarr;</span></a>'
         rel = f'<h2 id="related">Keep reading</h2><div class="related">{cards}</div>'
     art_ld = ld({'@context': 'https://schema.org', '@type': 'Article', 'headline': p['h1'], 'description': p['desc'],
-                 'mainEntityOfPage': BASE_URL + p['path'], 'dateModified': UPDATED,
+                 'mainEntityOfPage': BASE_URL + p['path'], 'dateModified': LASTMOD_ISO, **({'datePublished': p['date']} if p.get('date') else {}),
                  'image': IMAGES[p['image']]['src'] if p.get('image') else None,
                  'author': {'@type': 'Organization', 'name': f'{SITE_NAME} editorial team', 'url': BASE_URL + '/about/'},
                  'publisher': {'@type': 'Organization', 'name': SITE_NAME, 'url': BASE_URL + '/'}})
     fig = figure(p['image'], p.get('caption', '')) if p.get('image') else ''
     byline = (f'<div class="byline"><span>By <b><a href="/about/">{SITE_NAME} editorial team</a></b></span>'
-              f'<span>Updated {date.fromisoformat(UPDATED).strftime("%B %-d, %Y")}</span>'
+              + (f'<span>Published {date.fromisoformat(p["date"]).strftime("%B %-d, %Y")}</span>' if p.get('date') else '')
+              + f'<span>Updated {LASTMOD_HUMAN}</span>'
               '<span><a href="/editorial-policy/">Editorial policy</a></span></div>')
     return (head(p['title'], p['desc'], p['path'], extra=crumb_ld + art_ld + faq_ld, image=p.get('image')) + header(p['path'])
             + f'<div class="wrap">{nav}<div class="page"><article id="main">'
@@ -297,6 +310,13 @@ def render_simple(p):
 
 
 def write(path, html_text):
+    digest = hashlib.sha1(html_text.encode()).hexdigest()
+    rec = LASTMOD.get(path)
+    if not rec or rec['hash'] != digest:
+        rec = LASTMOD[path] = {'hash': digest, 'date': TODAY}
+    PAGE_DATES[path] = rec['date']
+    html_text = (html_text.replace(LASTMOD_ISO, rec['date'])
+                 .replace(LASTMOD_HUMAN, date.fromisoformat(rec['date']).strftime('%B %-d, %Y')))
     d = os.path.join(OUT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'index.html'), 'w') as f:
@@ -304,6 +324,23 @@ def write(path, html_text):
 
 
 TITLES = {}
+BLOG_JSON = os.path.join(ROOT, 'data', 'blog_articles.json')
+BLOG_DIR = os.path.join(ROOT, 'data', 'blog_content')
+
+
+def load_blog():
+    """Blog articles: metadata in data/blog_articles.json, body HTML in data/blog_content/<slug>.html.
+    Photo markers in the body, <!--IMG:<Commons file name>|<caption>-->, become credited figures."""
+    if not os.path.exists(BLOG_JSON):
+        return []
+    out = []
+    for a in json.load(open(BLOG_JSON)):
+        body = open(os.path.join(BLOG_DIR, a['slug'] + '.html')).read()
+        body = re.sub(r'<!--IMG:([^|>]+)\|([^>]*?)-->', lambda m: figure(m.group(1).strip(), m.group(2).strip()), body)
+        out.append(dict(a, path=f'/blog/{a["slug"]}/', title=a['seo_title'], desc=a['description'], body=body,
+                        crumbs=[('Blog', '/blog/'), (a['title'], None)], faq=[tuple(x) for x in a.get('faq', [])],
+                        sources=[tuple(x) for x in a.get('sources', [])], display_title=a['title']))
+    return sorted(out, key=lambda a: (a['date'], a['slug']), reverse=True)
 
 
 def main():
@@ -316,7 +353,22 @@ def main():
         TITLES[g['path']] = (g['nav'], g['card'])
     for s in states.STATES:
         TITLES[f'/states/{s["slug"]}/'] = (f'{s["name"]} mobile home insurance', f'Rules, risks and last-resort coverage in {s["name"]}.')
+    articles = load_blog()
+    for a in articles:
+        TITLES[a['path']] = (a['display_title'], a['excerpt'])
+    pages.BLOG = articles
     urls = []
+    for a in articles:
+        write(a['path'], render_article(a, 'blog'))
+        urls.append(a['path'])
+    blog_cards = ''.join(f'<a class="card" href="{a["path"]}"><h3>{e(a["display_title"])}</h3><p>{e(a["excerpt"])}</p>'
+                         f'<span class="go">{date.fromisoformat(a["date"]).strftime("%B %-d, %Y")} &middot; Read &rarr;</span></a>' for a in articles)
+    write('/blog/', render_simple({'path': '/blog/', 'crumbs': [('Blog', None)], 'title': 'Mobile Home Blog: Insurance, Repairs and Ownership Tips',
+                                   'desc': 'Articles for mobile and manufactured home owners: insurance, tie-downs, roofs, repairs, winter care, financing, and protecting your home from big storms.',
+                                   'h1': 'Mobile Home Insurance Guide Blog',
+                                   'deck': 'Practical, sourced articles on owning, protecting and insuring a mobile or manufactured home.',
+                                   'html': f'<div class="cards">{blog_cards}</div>' if articles else '<p>New articles are coming soon.</p>'}))
+    urls.append('/blog/')
     for g in guides.GUIDES:
         write(g['path'], render_article(g, 'guide'))
         urls.append(g['path'])
@@ -340,10 +392,14 @@ def main():
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in sorted(set(urls)):
-            f.write(f'<url><loc>{BASE_URL}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n')
+            f.write(f'<url><loc>{BASE_URL}{u}</loc><lastmod>{PAGE_DATES[u]}</lastmod></url>\n')
         f.write('</urlset>\n')
     with open(os.path.join(OUT, 'robots.txt'), 'w') as f:
         f.write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n')
+    for stale in set(LASTMOD) - set(PAGE_DATES):
+        del LASTMOD[stale]
+    with open(LASTMOD_FILE, 'w') as f:
+        json.dump(dict(sorted(LASTMOD.items())), f, indent=1)
     print(f'Built {len(set(urls))} pages into public/')
 
 

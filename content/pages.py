@@ -2,6 +2,7 @@
 from .common import MHS_PRICE, MHS_PRICE_MONTH, S_ACS, S_FEMA_MH, S_HUD, S_MHS, US_MOBILE_HOMES, US_MOBILE_SHARE, n, ul
 
 SITE = 'Mobile Home Insurance Guide'
+BLOG = []   # set by build.py before simple_pages() runs
 EMAIL = 'contact@mobilehomeinsuranceguide.com'
 
 
@@ -56,7 +57,10 @@ def simple_pages(states, guides, figure):
         '<li>Is <a href="/guides/mobile-home-flood-insurance/">flood insurance</a> needed, and is the home anchored so it qualifies?</li>'
         '<li>Does liability meet your park&rsquo;s or lender&rsquo;s requirement?</li></ul></div>'
         '<div><h2>Common questions</h2>' + faq_html + '</div></div></section>'
-        '<section class="band alt"><div class="wrap"><h2>More guides</h2>' + _cards(gcards[6:]) + '</div></section></main>')
+        '<section class="band alt"><div class="wrap"><h2>More guides</h2>' + _cards(gcards[6:]) + '</div></section>'
+        + (('<section class="band"><div class="wrap"><h2>Latest from the blog</h2>'
+            + _cards([(b['path'], b['display_title'], b['excerpt']) for b in BLOG[:3]])
+            + '<p><a href="/blog/">All articles &rarr;</a></p></div></section>') if BLOG else '') + '</main>')
     pages.append({'path': '/', 'raw': True, 'title': 'Mobile Home Insurance Guide: Coverage, Costs and Every State',
                   'desc': 'Plain-English guides to mobile and manufactured home insurance: what it covers, what it costs, where to turn if declined, and the rules in your state.',
                   'html': home_html, 'extra': site_ld + faq_ld})
