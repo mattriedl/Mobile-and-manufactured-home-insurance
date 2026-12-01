@@ -75,5 +75,109 @@
       "/guides/mobile-home-flood-insurance/",
       "/states/florida/"
     ]
+  },
+  {
+    "slug": "how-to-winterize-a-mobile-home",
+    "title": "How to Winterize a Mobile Home and Keep Pipes From Freezing",
+    "seo_title": "How to Winterize a Mobile Home: Pipes, Heat Tape, Insurance",
+    "h1": "How to Winterize a Mobile Home and Protect Your Pipes",
+    "description": "How to winterize a mobile home step by step: protect pipes, check heat tape, drain a vacant home, thaw frozen pipes safely, and keep frozen-pipe claims covered.",
+    "excerpt": "Step-by-step winterizing for a mobile home you live in or one left empty, how to keep the pipes under the floor from freezing, and what your insurer expects.",
+    "deck": "The water lines under a manufactured home freeze faster than pipes in most houses. Here is how to protect them, how to drain a home that will sit empty, and how to keep a frozen-pipe claim covered.",
+    "date": "2026-12-01",
+    "category": "Protecting your home",
+    "keywords": [
+      "how to winterize a mobile home",
+      "winterize mobile home",
+      "mobile home frozen pipes",
+      "how to keep pipes from freezing in mobile home",
+      "heat tape for mobile home pipes",
+      "how to winterize a vacant mobile home",
+      "how to thaw frozen pipes under mobile home",
+      "how much does it cost to winterize a mobile home"
+    ],
+    "image": "Creekside Mobile Home Park, Esperance, New York (winter).jpg",
+    "caption": "Manufactured homes on a winter evening in Esperance, New York",
+    "faq": [
+      [
+        "At what temperature do mobile home pipes freeze?",
+        "Water freezes at 32&deg;F, but how cold it must get outside before pipes freeze depends on insulation, wind and skirting. The U.S. Department of Energy notes that in southern states, where pipes are often less protected, problems can start at around 20&deg;F. Exposed risers under a mobile home are usually the first to freeze."
+      ],
+      [
+        "What temperature should I keep my mobile home at in winter?",
+        "Keep the thermostat at the same setting day and night during cold weather. If you will be away, the American Red Cross says to leave the heat on at no lower than 55&deg;F. Your insurer may have its own minimum, so check your policy."
+      ],
+      [
+        "Should I leave the heat on in a winterized mobile home?",
+        "Draining the water is the main protection for a vacant home, but many owners also leave the furnace on at a low setting if it is safe to do so. Ask your insurer what it requires for a home that will be empty, and get the answer in writing."
+      ],
+      [
+        "Do I need heat tape on my mobile home pipes?",
+        "In areas with freezing temperatures, most manufactured homes use listed heat tape on the water riser along with insulation. Federal rules require a GFCI-protected outlet under the home for it, within 2 feet of the water inlet. Inspect it every fall and replace damaged tape."
+      ],
+      [
+        "Does mobile home insurance cover frozen pipes?",
+        "Usually, if the damage was sudden and you took reasonable care, such as keeping the home heated or shutting off and draining the water while it was vacant. Damage may not be covered if the insurer finds you neglected those steps or if the home was vacant beyond the policy's limit."
+      ],
+      [
+        "What kind of antifreeze is used to winterize a mobile home?",
+        "Use non-toxic RV or plumbing antifreeze (propylene glycol) in drain traps and toilet bowls. Never use automotive antifreeze, which is poisonous."
+      ]
+    ],
+    "sources": [
+      [
+        "American Red Cross: Preventing and thawing frozen pipes",
+        "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html"
+      ],
+      [
+        "Plumbing freeze protection, 24 CFR 3280.603 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3280.603"
+      ],
+      [
+        "Installation freeze protection, 24 CFR 3285.603 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.603"
+      ],
+      [
+        "Heat tape receptacle outlet, 24 CFR 3280.806 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3280.806"
+      ],
+      [
+        "U.S. Consumer Product Safety Commission: Inspect heat tapes and cables as you winterize your home",
+        "https://www.cpsc.gov/content/inspect-heat-tapes-cables-as-you-winterize-your-home"
+      ],
+      [
+        "NAIC: Will my homeowners insurance policy cover water damage from a burst pipe?",
+        "https://content.naic.org/article/will-my-homeowners-insurance-policy-cover-water-damage-burst-pipe"
+      ],
+      [
+        "Maryland Insurance Administration: Protect your pipes",
+        "https://insurance.maryland.gov/Consumer/Pages/frozen-pipes.aspx"
+      ],
+      [
+        "DC Department of Insurance, Securities and Banking: frozen pipes advisory",
+        "https://disb.dc.gov/node/1381911"
+      ],
+      [
+        "U.S. Department of Energy: Turn down the temperature, don't let your pipes freeze",
+        "https://www.energy.gov/energysaver/articles/turn-down-temperature-dont-let-your-pipes-freeze"
+      ],
+      [
+        "U.S. Fire Administration: Portable heater fire safety",
+        "https://www.usfa.fema.gov/downloads/pdf/publications/portable_heater_fire_safety_flyer.pdf"
+      ],
+      [
+        "Vermont DFR: Consumer advisory on frozen pipes",
+        "https://dfr.vermont.gov/sites/finreg/files/documents/DFR_Consumer_Advisory_Frozen_Pipes_20250122_0.pdf"
+      ],
+      [
+        "Foremost: Can you insure a vacant home?",
+        "https://www.foremost.com/learning-center/can-you-insure-a-vacant-home.asp"
+      ]
+    ],
+    "related": [
+      "/guides/manufactured-home-insurance/",
+      "/guides/mobile-home-landlord-insurance/",
+      "/blog/mobile-home-tie-downs/"
+    ]
   }
 ]

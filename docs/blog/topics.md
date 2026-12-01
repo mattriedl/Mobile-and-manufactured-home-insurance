@@ -6,11 +6,11 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 | Date | Slug | Primary keyword | Volume / KD (cluster) |
 |---|---|---|---|
 | 2026-11-30 | mobile-home-tie-downs | mobile home tie downs | 2,400 / 0 (mobile home anchors 3,600 / 0; mobile home anchors and tie downs 720 / 0; double wide mobile home tie downs 50 / 0; how to install tie downs on a mobile home 40 / 0; how many tie-downs are required for a mobile home 30 / 0; mobile home tie-downs for concrete 30 / 0) |
+| 2026-12-01 | how-to-winterize-a-mobile-home | how to winterize a mobile home | 260 / 0 (winterize mobile home 210 / 0, CPC $9.36; mobile home frozen pipes 480 / 5; frozen pipes mobile home 480 / 4; heat tape for mobile home pipes 480 / 0; how to keep pipes from freezing in mobile home 140 / 5; how to winterize a vacant mobile home 40 / 0; how to thaw frozen pipes under mobile home 30 / 0; how much does it cost to winterize a mobile home 20 / 0) |
 
 ## Backlog
 | Topic | Seed / primary keyword | Notes |
 |---|---|---|
-| How to winterize a mobile home | how to winterize a mobile home | 260 / 0 (winterize mobile home 210 / 0, CPC $9; how to winterize a vacant mobile home 40 / 0). Seasonal: publish by early December. Tie to frozen-pipe claims and vacancy clauses |
 | Mobile home roof repair | mobile home roof repair | 1,600 / 0, CPC $26.58 (fixing mobile home roof 1,600 / 0; mobile home roof repairs leaks 170 / 0; mobile home roof repair companies 110 / 0, CPC $83.66). Link to roof claims and roof age in insurance |
 | Mobile home roof replacement cost | mobile home roof replacement cost | 1,000 / 2, CPC $15.98 (single-wide 260 / 0; double-wide 210 / 0; roof replacement mobile home 590 / 0). Cost factors only unless a credible price source exists |
 | Mobile home roof over | mobile home roof over | 720 / 0, CPC $14.74 (roof over kits 590 / 0; single wide roof over 320 / 0; metal roof over kits 140 / 0) |
@@ -24,8 +24,10 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 | VA loan for a mobile home | va loan for a mobile home | 2,900 / 0, CPC $15.77 (va loan mobile home financing 2,900 / 13). VA sources |
 | How to buy a mobile home | how to buy a mobile home | 1,300 / 0 (how does buying a mobile home work 140 / 0; steps to buy a mobile home 50 / 1) |
 | Do mobile homes depreciate? | do mobile homes depreciate | 720 / 8 (are mobile homes a good investment 1,000 / 5). Link to ACV vs replacement cost |
-| Mobile home skirting and underpinning | mobile home underpinning | 4,400 / 0. Wind damage, pests, frozen pipes, insurance |
+| Mobile home skirting and underpinning | mobile home underpinning | 4,400 / 0 (insulating mobile home skirting 1,900 / 0, CPC $0.83). Wind damage, pests, frozen pipes, insurance. Link to the winterizing post |
 | Hurricane preparation for mobile homes | mobile home hurricane preparation | Seasonal: publish April-May. NWS/FEMA sources; hurricane deductibles |
 | Tornado safety in a mobile home | mobile home tornado safety | Seasonal: publish February-March. NWS guidance |
 | Moving a mobile home | moving a mobile home | Trip/transit coverage, permits, re-installation |
 | Filing a mobile home insurance claim | mobile home insurance claim | Steps, documentation, ACV disputes, state complaint process |
+| Mobile home heat tape | mobile home heat tape | 1,300 / 0, CPC $0.61 (heat tape for mobile home pipes 480 / 0 is used as a secondary in the winterizing post, so this needs a distinct angle: choosing, installing and replacing heat tape safely, CPSC fire guidance). Publish Oct-Nov |
+| Frozen pipe insurance claims | does homeowners insurance cover frozen pipes | 320 / 7. Could fold into the claims article; avoid overlap with the winterizing post's insurance section |

@@ -1,15 +1,19 @@
 {
  "/": {
-  "hash": "98519d2889e043b79bc7cf06b95accc97b8f954e",
-  "date": "2026-11-30"
+  "hash": "b9c60b775e6308565fd84ce35daa8a71cb2b53da",
+  "date": "2026-12-01"
  },
  "/about/": {
   "hash": "fa8a11d3b3a3ff171d316da1471990ef1d4cc18e",
   "date": "2026-11-30"
  },
  "/blog/": {
-  "hash": "48bcdc333b91de9ecb05fd3fd100b2bde873fb70",
-  "date": "2026-11-30"
+  "hash": "a82245b502280ec9de1a324404e059527792df03",
+  "date": "2026-12-01"
+ },
+ "/blog/how-to-winterize-a-mobile-home/": {
+  "hash": "a5c5f2015e66d63762c3d78d0bc0c07773b70551",
+  "date": "2026-12-01"
  },
  "/blog/mobile-home-tie-downs/": {
   "hash": "ed914a2193e8d5a524ec419349e9fd0eefaa6cfd",
