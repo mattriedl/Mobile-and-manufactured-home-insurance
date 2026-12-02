@@ -8,6 +8,34 @@ Every article must be accurate, specific, sourced and genuinely more useful than
 
 ---
 
+## 0. Quality first (read this before every run)
+
+The blog posts **twice a week** on purpose. In late November 2026 Google pulled
+back search visibility on Matt's newest sites right after a burst of fast publishing.
+Fewer, clearly better articles is the response. Every article must earn its place.
+
+1. **Information gain or no article.** Before writing, read the top 5 results for the
+   primary keyword (get_serp_results, then open them). Write down at least **3 specific
+   things this article will give the reader that none of them do**: for example verified
+   current dates, prices or hours; a comparison table built from official data; local
+   details only a well-researched guide would have; a worked example; a decision
+   checklist. If you can't find 3, choose a different topic.
+2. **Refresh before you add.** If an existing article on this site already covers half or
+   more of the search intent, don't write a near-duplicate. Improve that article instead
+   (new verified facts, sections, FAQ entries, photos, an updated date) and report the run
+   as a refresh. A refresh counts as this run's post.
+3. **Can't beat page one? Skip it.** If page one is all official sites or huge publishers
+   answering the question well, pick another backlog topic.
+4. **No padding.** No generic intros, no restating the question, nothing written only to
+   reach a word count. If a topic is fully answered in fewer words than the range, add
+   real depth (tables, examples, specifics) or choose a bigger topic. Never pad.
+5. **Every specific claim comes from a source you actually opened** during this run.
+6. **One article per run, never more.** Don't change the schedule or publish extra posts.
+7. In the final report, list the 3+ information-gain points and whether this was a new
+   article or a refresh.
+
+---
+
 ## 1. Choose the topic and keywords (OpenSEO + web search)
 
 OpenSEO project: **Mobile & Manufactured Home Insurance**, `cadad014-26ca-48be-b14a-4ecace970147` (US / English).
