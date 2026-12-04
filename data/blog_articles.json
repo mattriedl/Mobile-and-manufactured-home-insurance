@@ -179,5 +179,106 @@
       "/guides/mobile-home-landlord-insurance/",
       "/blog/mobile-home-tie-downs/"
     ]
+  },
+  {
+    "slug": "mobile-home-roof-repair",
+    "title": "Mobile Home Roof Repair: Leaks, Options, Permits and Insurance",
+    "seo_title": "Mobile Home Roof Repair: Find Leaks, Fix Them, Get Covered",
+    "h1": "Mobile Home Roof Repair: How to Find Leaks, Fix Them and Protect Your Coverage",
+    "description": "Mobile home roof repair made simple: find leaks, tell them from condensation, choose fixes by roof type, check permits and learn what insurance will pay.",
+    "excerpt": "How to find a mobile home roof leak, rule out winter condensation, pick the right repair for metal, shingle or membrane roofs, and know when insurance pays.",
+    "deck": "Where manufactured home roofs leak, which repairs suit metal, shingle and membrane roofs, when you need a contractor or permit, and what insurance will and won't cover.",
+    "date": "2026-12-04",
+    "category": "Repairs and maintenance",
+    "keywords": [
+      "mobile home roof repair",
+      "fixing mobile home roof",
+      "mobile home roof leak repair",
+      "mobile home roof leak",
+      "how to repair a roof on a mobile home",
+      "mobile home roof repair cost",
+      "single wide mobile home roof repair",
+      "metal mobile home roof repair",
+      "mobile home roof maintenance"
+    ],
+    "image": "Manufactured Home Roof Is Built And Lifted In Place.jpg",
+    "caption": "Roof trusses for a manufactured home being built and lifted into place at the factory",
+    "faq": [
+      [
+        "How do I stop my mobile home roof from leaking?",
+        "Find the source first: check vents, flues, seams, the J-rail along the edge and any rumble buttons, and make sure the stain isn&rsquo;t winter condensation. Then reseal or patch with a product made for your roof material. If the roof is soft or sagging, call a contractor."
+      ],
+      [
+        "Can I walk on a mobile home roof?",
+        "Carefully, and only where it is supported. Many manufactured home roofs have trusses 16 or 24 inches apart, and stepping between them can dent the roof, open a seam or break through the ceiling. Work from a ladder where you can, step only on the trusses or edge, and stay off wet, icy or snowy roofs."
+      ],
+      [
+        "How often should a mobile home roof be resealed or re-coated?",
+        "Follow the coating maker&rsquo;s instructions for your product. Foremost Insurance&rsquo;s metal roof guide says metal roof coatings should be redone about every two years. Check vent and seam sealant at least twice a year and after storms."
+      ],
+      [
+        "Does homeowners insurance cover a leaking mobile home roof?",
+        "It depends on the cause. Policies generally cover sudden damage from a covered event such as wind, hail, a fallen tree or the weight of snow, minus your deductible. They generally don&rsquo;t cover wear and tear, lack of maintenance or slow leaks that develop over time."
+      ],
+      [
+        "Do I need a permit to repair my mobile home roof?",
+        "It depends on your state and the job. In California, for example, re-roofing with the old covering removed, truss or rafter repairs, sheathing repairs and roof-overs all need a permit from HCD, while applying a liquid coating isn&rsquo;t treated as a re-roof. Check with your state&rsquo;s manufactured housing program or local building department."
+      ],
+      [
+        "How much snow can a mobile home roof hold?",
+        "HUD Code homes are built for the roof load zone on the data plate: 20 pounds per square foot in the South zone, 30 in the Middle zone and 40 in the North zone, unless the plate lists a higher design load. Watch for sagging ceilings, creaking and sticking doors, and rake snow from the ground."
+      ]
+    ],
+    "sources": [
+      [
+        "eCFR: 24 CFR 3280.305, Structural design requirements (roof loads, roofing and penetrations)",
+        "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3280/subpart-D/section-3280.305"
+      ],
+      [
+        "eCFR: 24 CFR 3282.7, Definitions (alteration)",
+        "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3282/subpart-A/section-3282.7"
+      ],
+      [
+        "California HCD: Manufactured Home Alterations and Permit Guidelines (HCD MH 604)",
+        "https://www.hcd.ca.gov/sites/default/files/docs/manufactured-and-mobilehomes/hcd-mh-604.pdf"
+      ],
+      [
+        "HUD User: Moisture Problems in Manufactured Homes (Manufactured Housing Research Alliance, 2000)",
+        "https://www.huduser.gov/portal/publications/moisture.pdf"
+      ],
+      [
+        "FEMA P-957: Snow Load Safety Guide",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59955/pdf/GOVPUB-HS5_100-PURL-gpo59955.pdf"
+      ],
+      [
+        "Mass.gov: Roof collapse and snow removal safety information",
+        "https://www.mass.gov/info-details/roof-collapse-and-snow-removal-safety-information"
+      ],
+      [
+        "Maryland Insurance Administration: Consumer advisory on roof replacement",
+        "https://insurance.maryland.gov/Consumer/Pages/roof-replacement.aspx"
+      ],
+      [
+        "Texas Department of Insurance: Replacing your roof",
+        "https://www.tdi.texas.gov/tips/replacing-your-roof.html"
+      ],
+      [
+        "Missouri Department of Commerce and Insurance: Raising the roof on insurance coverage",
+        "https://dci.mo.gov/node/596"
+      ],
+      [
+        "DC Department of Insurance, Securities and Banking: Roof damage claims",
+        "https://disb.dc.gov/page/roof-damage-claims-what-you-need-know"
+      ],
+      [
+        "Foremost Insurance: Repairing a metal roof",
+        "https://www.foremost.com/learning-center/repairing-a-metal-roof/"
+      ]
+    ],
+    "related": [
+      "/guides/older-mobile-home-insurance/",
+      "/blog/how-to-winterize-a-mobile-home/",
+      "/guides/manufactured-home-insurance/"
+    ]
   }
 ]

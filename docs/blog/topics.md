@@ -7,11 +7,11 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 |---|---|---|---|
 | 2026-11-30 | mobile-home-tie-downs | mobile home tie downs | 2,400 / 0 (mobile home anchors 3,600 / 0; mobile home anchors and tie downs 720 / 0; double wide mobile home tie downs 50 / 0; how to install tie downs on a mobile home 40 / 0; how many tie-downs are required for a mobile home 30 / 0; mobile home tie-downs for concrete 30 / 0) |
 | 2026-12-01 | how-to-winterize-a-mobile-home | how to winterize a mobile home | 260 / 0 (winterize mobile home 210 / 0, CPC $9.36; mobile home frozen pipes 480 / 5; frozen pipes mobile home 480 / 4; heat tape for mobile home pipes 480 / 0; how to keep pipes from freezing in mobile home 140 / 5; how to winterize a vacant mobile home 40 / 0; how to thaw frozen pipes under mobile home 30 / 0; how much does it cost to winterize a mobile home 20 / 0) |
+| 2026-12-04 | mobile-home-roof-repair | mobile home roof repair | 1,600 / 0, CPC $26.58 (fixing mobile home roof 1,600 / 0; mobile home roof leak repair 170 / 0; mobile home roof repair cost 170 / 0; how to repair a roof on a mobile home 110 / 22; mobile home roof leak 90 / 0; single wide mobile home roof repair 70 / 5; metal mobile home roof repair 50 / 0; mobile home roof maintenance 50 / 6) |
 
 ## Backlog
 | Topic | Seed / primary keyword | Notes |
 |---|---|---|
-| Mobile home roof repair | mobile home roof repair | 1,600 / 0, CPC $26.58 (fixing mobile home roof 1,600 / 0; mobile home roof repairs leaks 170 / 0; mobile home roof repair companies 110 / 0, CPC $83.66). Link to roof claims and roof age in insurance |
 | Mobile home roof replacement cost | mobile home roof replacement cost | 1,000 / 2, CPC $15.98 (single-wide 260 / 0; double-wide 210 / 0; roof replacement mobile home 590 / 0). Cost factors only unless a credible price source exists |
 | Mobile home roof over | mobile home roof over | 720 / 0, CPC $14.74 (roof over kits 590 / 0; single wide roof over 320 / 0; metal roof over kits 140 / 0) |
 | Metal roof for a mobile home | metal roof for mobile homes | 1,600 / 0, CPC $12.39 (tin roof for mobile home 1,600 / 0; how to install a metal roof on a mobile home 170 / 0) |
@@ -31,3 +31,4 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 | Filing a mobile home insurance claim | mobile home insurance claim | Steps, documentation, ACV disputes, state complaint process |
 | Mobile home heat tape | mobile home heat tape | 1,300 / 0, CPC $0.61 (heat tape for mobile home pipes 480 / 0 is used as a secondary in the winterizing post, so this needs a distinct angle: choosing, installing and replacing heat tape safely, CPSC fire guidance). Publish Oct-Nov |
 | Frozen pipe insurance claims | does homeowners insurance cover frozen pipes | 320 / 7. Could fold into the claims article; avoid overlap with the winterizing post's insurance section |
+| Mobile home roof coating | mobile home roof coating | 1,600 / 0, CPC $1.60 (mobile home roof seal 720 / 0; mobile home roof repair products 70 / 4). Choosing and applying coatings by roof type; link to the roof repair post, don't repeat its leak-finding section |
