@@ -280,5 +280,111 @@
       "/blog/how-to-winterize-a-mobile-home/",
       "/guides/manufactured-home-insurance/"
     ]
+  },
+  {
+    "slug": "mobile-home-leveling",
+    "title": "Mobile Home Leveling: Signs, Federal Rules, Cost and Insurance",
+    "seo_title": "Mobile Home Leveling: Signs, Rules, Cost and Insurance",
+    "h1": "Mobile Home Leveling: When Your Home Needs It and How It's Done",
+    "description": "Mobile home leveling explained: warning signs, the federal 1/4-inch rule, how releveling is done, what drives the cost and why insurance usually won't pay.",
+    "excerpt": "How to tell if a manufactured home is out of level, what the federal pier and shim rules require, how releveling works and where insurance fits in.",
+    "deck": "Sticking doors and cracked walls usually start with a sinking pier. Here is how to spot settling early, what a proper releveling job looks like and why it matters for your insurance.",
+    "date": "2026-12-07",
+    "category": "Repairs and maintenance",
+    "keywords": [
+      "mobile home leveling",
+      "how to level a mobile home",
+      "mobile home releveling",
+      "leveling a mobile home cost",
+      "how much does it cost to level a mobile home",
+      "mobile home leveling contractors",
+      "double-wide mobile home leveling",
+      "mobile home leveling jacks",
+      "water level for leveling mobile home",
+      "how often should a mobile home be leveled"
+    ],
+    "image": "FEMA - 33780 - FEMA contractor installs piers for a mobile home in California.jpg",
+    "caption": "Hydraulic jacks and wood cribbing under a manufactured home's steel frame during pier work",
+    "faq": [
+      [
+        "How do I know if my mobile home needs leveling?",
+        "Common signs are doors and windows that stick or won&rsquo;t latch, diagonal cracks above doors and windows, floors that slope, gaps between the piers and the steel frame, and a seam opening along the marriage line of a double-wide. The federal standard treats a home as level when adjacent piers are within 1/4 inch of each other and doors and windows don&rsquo;t bind."
+      ],
+      [
+        "How often should a mobile home be leveled?",
+        "There is no federal schedule. Check the home yourself once a year and after hard freezes, very wet seasons or storms. Many homes go years between releveling, while homes on new fill, expansive clay or shallow footings in cold climates may need adjustment every year or two. The first year after a home is set is when most settling happens."
+      ],
+      [
+        "Can I level my mobile home myself?",
+        "Small shim adjustments are possible for experienced owners, but releveling means lifting a heavy structure with jacks, and mistakes can crack walls, strain plumbing or cause serious injury. Some states require a licensed installer for work on the support system. Never go under a home held up only by jacks."
+      ],
+      [
+        "How much does it cost to level a mobile home?",
+        "There is no reliable national average. The price depends on the number of sections, how far the home has settled, how many piers or footings need repair, access under the home, tie-down work, skirting removal and any permits. Get written quotes for the same scope from more than one licensed contractor."
+      ],
+      [
+        "Does homeowners insurance cover mobile home leveling?",
+        "Generally no. Releveling is maintenance, and damage from gradual settling falls under the common exclusions for wear and tear and earth movement. If a sudden covered event, such as a windstorm or a vehicle hitting the home, knocks it off its piers, the resulting damage may be covered under that claim after your deductible."
+      ],
+      [
+        "What is a water level and why do installers use it?",
+        "It is a long clear hose filled with water. Because water settles at the same height at both ends, it lets an installer compare the height of piers far apart, around corners and under the home, where a bubble level can&rsquo;t reach."
+      ],
+      [
+        "Do tie-downs need adjusting after leveling?",
+        "Yes. Raising or lowering the frame changes strap tension, so tie-down straps should be checked and re-tensioned after any releveling, and corroded straps or loose anchors replaced."
+      ]
+    ],
+    "sources": [
+      [
+        "Final leveling of manufactured home, 24 CFR 3285.6 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.6"
+      ],
+      [
+        "Model Manufactured Home Installation Standards, 24 CFR Part 3285 (eCFR)",
+        "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3285"
+      ],
+      [
+        "Pier configuration, 24 CFR 3285.304 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.304"
+      ],
+      [
+        "Pier location and spacing, 24 CFR 3285.310 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.310"
+      ],
+      [
+        "Footings, 24 CFR 3285.312 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.312"
+      ],
+      [
+        "HUD Manufactured Home Dispute Resolution Program",
+        "https://www.hud.gov/hud-partners/manufactured-home-dispute-resolution"
+      ],
+      [
+        "Texas Department of Housing and Community Affairs: What you need to know before buying a manufactured home",
+        "https://www.tdhca.texas.gov/sites/default/files/mh/docs/mhtips.pdf"
+      ],
+      [
+        "Texas Department of Insurance: What your home policy won't cover",
+        "https://www.tdi.texas.gov/tips/what-your-home-policy-wont-cover.html"
+      ],
+      [
+        "Maryland Insurance Administration: Homeowners insurance guide",
+        "https://insurance.maryland.gov/Consumer/Documents/publications/homeownersinsguide.pdf"
+      ],
+      [
+        "California Department of Insurance: Residential insurance guide",
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm"
+      ],
+      [
+        "Pennsylvania Housing Research Center (Penn State): Foundation systems for relocated manufactured housing",
+        "https://www.phrc.psu.edu/assets/docs/Publications/FoundationSystemsforRelocatedManufHousing.pdf"
+      ]
+    ],
+    "related": [
+      "/blog/mobile-home-tie-downs/",
+      "/guides/manufactured-home-insurance/",
+      "/blog/mobile-home-roof-repair/"
+    ]
   }
 ]
