@@ -198,5 +198,45 @@
   "license": "Public domain",
   "license_url": "",
   "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/FEMA_-_33788_-_County_building_inspector_at_a_FEMA_supplied_mobile_home_in_California.jpg/1280px-FEMA_-_33788_-_County_building_inspector_at_a_FEMA_supplied_mobile_home_in_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "FEMA - 291 - Hazard Mitigation - support structures beneath mobile home.jpg": {
+  "src": "/assets/img/fema-291-hazard-mitigation-support-structures-beneath-mobile-home.webp",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:FEMA_-_291_-_Hazard_Mitigation_-_support_structures_beneath_mobile_home.jpg",
+  "artist": "Dave Gatley",
+  "license": "Public domain",
+  "license_url": "",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/2/26/FEMA_-_291_-_Hazard_Mitigation_-_support_structures_beneath_mobile_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "FEMA - 293 - Hazard Mitigation - support structures beneath mobile home.jpg": {
+  "src": "/assets/img/fema-293-hazard-mitigation-support-structures-beneath-mobile-home.webp",
+  "w": 960,
+  "h": 611,
+  "page": "https://commons.wikimedia.org/wiki/File:FEMA_-_293_-_Hazard_Mitigation_-_support_structures_beneath_mobile_home.jpg",
+  "artist": "Dave Gatley",
+  "license": "Public domain",
+  "license_url": "",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/FEMA_-_293_-_Hazard_Mitigation_-_support_structures_beneath_mobile_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ "Mobile Home raised above the banks of the Ohoopee River, Tattnall County.jpg": {
+  "src": "/assets/img/mobile-home-raised-above-the-banks-of-the-ohoopee-river-tattnall-count.webp",
+  "w": 1100,
+  "h": 733,
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_Home_raised_above_the_banks_of_the_Ohoopee_River,_Tattnall_County.jpg",
+  "artist": "Michael Rivera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mobile_Home_raised_above_the_banks_of_the_Ohoopee_River%2C_Tattnall_County.jpg/1280px-Mobile_Home_raised_above_the_banks_of_the_Ohoopee_River%2C_Tattnall_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Mobile home with garage and foundation.jpg": {
+  "src": "/assets/img/mobile-home-with-garage-and-foundation.webp",
+  "w": 1100,
+  "h": 626,
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_home_with_garage_and_foundation.jpg",
+  "artist": "Wikideas1",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mobile_home_with_garage_and_foundation.jpg/1280px-Mobile_home_with_garage_and_foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  }
 }

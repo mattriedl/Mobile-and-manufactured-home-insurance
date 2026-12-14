@@ -386,5 +386,114 @@
       "/guides/manufactured-home-insurance/",
       "/blog/mobile-home-roof-repair/"
     ]
+  },
+  {
+    "slug": "mobile-home-foundation",
+    "title": "Mobile Home Foundations: Types, Permanent Rules, Cost and Insurance",
+    "seo_title": "Mobile Home Foundation Types, Permanent Rules and Cost",
+    "h1": "Mobile Home Foundations: Types, Permanent Rules and What They Mean for Insurance",
+    "description": "Mobile home foundation types compared, what lenders and flood insurance count as a permanent foundation, engineer certifications, cost factors and insurance.",
+    "excerpt": "Piers, runners, slabs, crawl spaces and basements compared, plus what FHA, USDA, Fannie Mae and flood insurance mean by a permanent foundation.",
+    "deck": "Your foundation decides whether you can get a mortgage, title the home as real estate and buy flood insurance. Here is how the types compare and what each set of rules requires.",
+    "date": "2026-12-14",
+    "category": "Buying and financing",
+    "keywords": [
+      "mobile home foundation",
+      "mobile home foundation types",
+      "permanent mobile home foundation",
+      "manufactured home foundation",
+      "mobile home foundation requirements",
+      "manufactured home foundation requirements",
+      "mobile home foundation cost",
+      "mobile home slab foundation",
+      "mobile home basement foundation"
+    ],
+    "image": "Mobile home with garage and foundation.jpg",
+    "caption": "A concrete slab poured and ready for a manufactured home, next to a new detached garage",
+    "faq": [
+      [
+        "What is the cheapest permanent foundation for a mobile home?",
+        "There is no single answer, because the price depends on the soil, the frost depth and what your lender requires. Pier systems on engineered footings below the frost line usually cost less than a full perimeter wall or basement, but they only count as permanent if they are designed for the site and certified. Ask your lender which standard applies and get the engineer&rsquo;s design before comparing quotes."
+      ],
+      [
+        "What is a foundation certification for a mobile home?",
+        "It is a signed, site-specific statement from a licensed professional engineer or registered architect that the foundation under a particular home meets the required standard. FHA requires one that follows HUD&rsquo;s Permanent Foundations Guide for Manufactured Housing, and USDA requires a certification of proper foundation. An existing FHA certification can be reused if the foundation hasn&rsquo;t been altered or damaged."
+      ],
+      [
+        "Can you put a mobile home on a permanent foundation later?",
+        "Usually, yes. The home is lifted or moved aside while the new foundation is built, then reset, leveled and re-anchored, and an engineer certifies the result. To get a mortgage you will generally also need the home and land classified as real property under your state&rsquo;s rules, and lenders such as Fannie Mae require the towing hitch, wheels and axles removed."
+      ],
+      [
+        "Is a mobile home on piers a permanent foundation?",
+        "Not automatically. A home on piers and anchors installed under the federal installation standards is legally installed, but a lender&rsquo;s permanent foundation must be site-built of durable materials, with footings below the frost line and rated anchorage. Some pier systems meet that when engineered and certified; typical surface pads do not."
+      ],
+      [
+        "Does a permanent foundation lower mobile home insurance?",
+        "Ask your insurer, because rating rules and discounts vary by company. The foundation matters most for eligibility: the National Flood Insurance Program requires a manufactured home to be anchored to a permanent foundation, and insurers commonly ask how a home is supported and anchored before they quote it."
+      ],
+      [
+        "Can a mobile home have a basement?",
+        "Yes, if the home is designed or approved for installation over a basement and the foundation is engineered for it. Basements usually cost the most, and in regulated flood zones the lowest floor must be at or above the base flood elevation, which rules out most basements."
+      ]
+    ],
+    "sources": [
+      [
+        "HUD: Permanent Foundations Guide for Manufactured Housing, Chapter 1",
+        "https://www.hud.gov/sites/documents/49303gc1guid.pdf"
+      ],
+      [
+        "HUD Mortgagee Letter 2009-16: Manufactured housing foundation certifications",
+        "https://www.hud.gov/sites/documents/09-16ml.pdf"
+      ],
+      [
+        "FHA manufactured home eligibility, 24 CFR 203.43f (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/203.43f"
+      ],
+      [
+        "USDA guaranteed loans for manufactured homes, 7 CFR 3555.208 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/7/3555.208"
+      ],
+      [
+        "Fannie Mae Selling Guide B2-3-02: Factory-built housing",
+        "https://selling-guide.fanniemae.com/sel/b2-3-02/special-property-eligibility-and-underwriting-considerations-factory-built-housing"
+      ],
+      [
+        "Model Manufactured Home Installation Standards, 24 CFR Part 3285 (eCFR)",
+        "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3285"
+      ],
+      [
+        "Footings, 24 CFR 3285.312 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.312"
+      ],
+      [
+        "Floodplain management criteria, 44 CFR 60.3 (eCFR)",
+        "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60/subpart-A/section-60.3"
+      ],
+      [
+        "FEMA: Manufactured homes NFIP coverage fact sheet",
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-09/fema-manufactured-homes-nfip-coverage-factsheet-08-2025.pdf"
+      ],
+      [
+        "FEMA P-85: Protecting Manufactured Homes from Floods and Other Hazards",
+        "https://fema.gov/sites/default/files/2020-08/fema_p85.txt"
+      ],
+      [
+        "Texas Department of Housing and Community Affairs: Statement of Ownership FAQ",
+        "https://tdhca.texas.gov/frequently-asked-questions-statement-ownership"
+      ],
+      [
+        "Texas Department of Insurance: What your home policy won't cover",
+        "https://www.tdi.texas.gov/tips/what-your-home-policy-wont-cover.html"
+      ],
+      [
+        "Angi: Mobile home foundation types",
+        "https://www.angi.com/articles/mobile-home-foundation.htm"
+      ]
+    ],
+    "related": [
+      "/blog/mobile-home-leveling/",
+      "/guides/mobile-home-flood-insurance/",
+      "/blog/mobile-home-tie-downs/"
+    ]
   }
 ]
