@@ -495,5 +495,95 @@
       "/guides/mobile-home-flood-insurance/",
       "/blog/mobile-home-tie-downs/"
     ]
+  },
+  {
+    "slug": "mobile-home-skirting",
+    "title": "Mobile Home Skirting: Types, Venting Rules, Cost and Insurance",
+    "seo_title": "Mobile Home Skirting: Types, Vent Rules, Cost, Insurance",
+    "h1": "Mobile Home Skirting: Types, Federal Rules, Cost and What Insurance Covers",
+    "description": "Mobile home skirting compared: vinyl, metal, faux stone and masonry, HUD venting and access rules with a worked example, cost factors and insurance claims.",
+    "excerpt": "Vinyl, metal, faux stone, insulated and masonry skirting compared, plus the federal venting, vapor retarder and access rules most installs miss, and how insurance treats skirting damage.",
+    "deck": "Skirting keeps out wind, cold and animals, but it has to follow federal rules on venting and access. Here is how the materials compare, how much venting your home needs and where insurance draws the line.",
+    "date": "2026-12-29",
+    "category": "Protecting your home",
+    "keywords": [
+      "mobile home skirting",
+      "mobile home underpinning",
+      "types of mobile home skirting",
+      "vented mobile home skirting",
+      "insulated mobile home skirting",
+      "install mobile home skirting",
+      "how to replace mobile home skirting",
+      "mobile home skirting installation cost",
+      "cost to replace skirting on mobile home",
+      "cheapest skirting for mobile home"
+    ],
+    "image": "Manufactured Home in Lakeside, Oregon.jpg",
+    "caption": "An older manufactured home in Lakeside, Oregon, with skirting closing in the space beneath the floor",
+    "faq": [
+      [
+        "Is skirting required on a mobile home?",
+        "Not by the federal installation standards, which only set rules for skirting &ldquo;if used&rdquo;. Your state installation program, local building department, park lease or lender may require it, so check each one. In some flood zones skirting is limited or must have flood openings or break away."
+      ],
+      [
+        "How many vents does mobile home skirting need?",
+        "Federal rules set a minimum vent area rather than a number of vents: 1 square foot of net free area for every 150 square feet of floor, or 1 per 1,500 square feet when a 6-mil vapor retarder covers the ground. Vents must be on at least two opposite sides. Some states, such as Oregon, also set a minimum number of vents."
+      ],
+      [
+        "Should I close my skirting vents in winter?",
+        "In freezing climates the federal rules require vent covers that can be opened or closed, so closing them during hard freezes is allowed. Open them again when the weather warms so moisture can escape, and never permanently seal the crawl space unless an engineer-designed system replaces the venting."
+      ],
+      [
+        "What is the cheapest skirting for a mobile home?",
+        "Plain vinyl panels are usually the lowest-cost option, followed by metal. The cheapest choice still needs vented panels on opposite sides, an access door and through-skirting vents for the dryer and any combustion air, so price the whole kit, not only the panels."
+      ],
+      [
+        "Can I put insulation behind mobile home skirting?",
+        "Yes, insulated panels or foam board behind skirting can warm the crawl space in cold climates. Keep the required vent area open, protect foam from sun and damage, and keep the ground vapor retarder intact, or the space can trap moisture."
+      ],
+      [
+        "Does homeowners insurance cover mobile home skirting?",
+        "A mobile home policy often pays for skirting damaged suddenly by a covered peril such as wind, hail or a falling tree, minus your deductible. It generally doesn&rsquo;t pay for skirting that is old, cracked or rotted, or for damage from animals, and standard policies exclude flood. Ask your insurer how your policy treats skirting."
+      ],
+      [
+        "Can skirting be attached to the ground?",
+        "The bottom rail is usually staked or set on the ground, but the panels should be able to move as the ground rises and falls with frost. Rigid skirting fixed tightly to both the home and the ground can crack or push on the home. Follow the skirting maker&rsquo;s instructions."
+      ]
+    ],
+    "sources": [
+      [
+        "Skirting and crawlspace ventilation, 24 CFR 3285.504-3285.505 (eCFR)",
+        "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-XX/part-3285/subpart-F"
+      ],
+      [
+        "Moisture control, 24 CFR 3285.204 (Cornell LII)",
+        "https://www.law.cornell.edu/cfr/text/24/3285.204"
+      ],
+      [
+        "FEMA P-85: Protecting Manufactured Homes from Floods and Other Hazards",
+        "https://fema.gov/sites/default/files/2020-08/fema_p85.txt"
+      ],
+      [
+        "NIST hazard mitigation methodology: mobile home skirting",
+        "https://www.nist.gov/document/hmm-item-skirting-skirting-mobile-home"
+      ],
+      [
+        "New Jersey Department of Banking and Insurance: Mobile home owners policy summary",
+        "https://nj.gov/dobi/division_consumers/insurance/homeownersummaries/mobilehome.pdf"
+      ],
+      [
+        "Oregon Building Codes Division: Under-floor enclosures study guide",
+        "https://www.oregon.gov/bcd/licensing/Documents/md-study-guides/mdisc-studyguide-chapter4.pdf"
+      ],
+      [
+        "Variform vinyl skirting brochure and warranty",
+        "https://plygem.com/variform/wp-content/uploads/shared/Widen%20Assets/Literature%20Library/Variform-Vinyl-Skirting-Brochure-and-Warranty.pdf"
+      ]
+    ],
+    "related": [
+      "/blog/how-to-winterize-a-mobile-home/",
+      "/blog/mobile-home-foundation/",
+      "/guides/manufactured-home-insurance/"
+    ]
   }
 ]
