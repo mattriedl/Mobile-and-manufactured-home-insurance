@@ -1,15 +1,19 @@
 {
  "/": {
-  "hash": "34b9549fe25848e1b9c10db8f16a7600038f1273",
-  "date": "2026-12-29"
+  "hash": "4e9182c7151499aaa6cec53e0e5ab2d797af0d9f",
+  "date": "2026-12-31"
  },
  "/about/": {
   "hash": "fa8a11d3b3a3ff171d316da1471990ef1d4cc18e",
   "date": "2026-11-30"
  },
  "/blog/": {
-  "hash": "416ff5056c3cf2d49593b5068a0b4a935a8c7a52",
-  "date": "2026-12-29"
+  "hash": "805a5ddfb5a2a1ca8e136b8dc0846c464f824dd4",
+  "date": "2026-12-31"
+ },
+ "/blog/chattel-loans-for-mobile-homes/": {
+  "hash": "75d54a9d0f015574d19fa5faa3d50c04496d3267",
+  "date": "2026-12-31"
  },
  "/blog/how-to-winterize-a-mobile-home/": {
   "hash": "a5c5f2015e66d63762c3d78d0bc0c07773b70551",
