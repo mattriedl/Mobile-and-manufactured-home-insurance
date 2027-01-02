@@ -140,5 +140,8 @@ once as an editor, checking every fact against its source.
 - Commit only the article, its metadata, topics.md, new photos (`public/assets/img`, `data/commons_images.json`),
   `data/lastmod.json` and the rebuilt `public/`. Message: `Blog: <title>`.
 - `git pull --rebase origin main`, rebuild and re-check if anything changed, then `git push origin main`.
-  Pushing to main deploys through Cloudflare Workers Builds once the repo is connected.
+  Pushing to main deploys the live site https://mobilehomeinsuranceguide.com through Cloudflare Workers Builds in a minute or two.
+- Check https://mobilehomeinsuranceguide.com/blog/<slug>/ returns 200 with the new title, then tell IndexNow about the new post and the
+  blog index: `python3 tools/indexnow.py https://mobilehomeinsuranceguide.com/blog/<slug>/ https://mobilehomeinsuranceguide.com/blog/` (uses the site's own key;
+  don't use OpenSEO submit_indexnow_urls, whose key isn't hosted on this site).
 - Save the article's keywords to the OpenSEO project (save_keywords, free) and append a research-log entry.

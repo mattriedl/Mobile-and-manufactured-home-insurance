@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'public')
 
 SITE_NAME = 'Mobile Home Insurance Guide'
-BASE_URL = 'https://mobilehomeinsuranceguide.com'   # planned domain, not yet registered
+BASE_URL = 'https://mobilehomeinsuranceguide.com'
 CONTACT_EMAIL = 'contact@mobilehomeinsuranceguide.com'
 ANALYTICS_ID = ''     # GA4 measurement ID, e.g. G-XXXXXXX. Empty = no analytics tag.
 GTM_ID = ''           # Google Tag Manager container ID, e.g. GTM-XXXXXXX
