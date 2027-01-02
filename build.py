@@ -22,7 +22,7 @@ OUT = os.path.join(ROOT, 'public')
 SITE_NAME = 'Mobile Home Insurance Guide'
 BASE_URL = 'https://mobilehomeinsuranceguide.com'
 CONTACT_EMAIL = 'contact@mobilehomeinsuranceguide.com'
-ANALYTICS_ID = ''     # GA4 measurement ID, e.g. G-XXXXXXX. Empty = no analytics tag.
+ANALYTICS_ID = 'G-7YLK79C41V'   # GA4 measurement ID, e.g. G-XXXXXXX. Empty = no analytics tag.
 GTM_ID = ''           # Google Tag Manager container ID, e.g. GTM-XXXXXXX
 ADSENSE_CLIENT = ''   # ca-pub-XXXXXXXXXXXXXXXX once AdSense is approved. Empty = ad slots render nothing.
 INDEXNOW_KEY = 'e0a01f15cef742a78b312fad202bcd5c'   # served at /<key>.txt so search engines accept IndexNow submissions

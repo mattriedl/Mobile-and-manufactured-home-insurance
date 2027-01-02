@@ -121,7 +121,7 @@ def simple_pages(states, guides, figure):
                   'title': f'Privacy Policy | {SITE}', 'desc': 'How Mobile Home Insurance Guide handles visitor data, including analytics, advertising cookies, third-party services and the choices available to you.',
                   'h1': 'Privacy Policy', 'deck': 'What we collect and how we use it.',
                   'html': '<h2>Information we collect</h2><p>We don&rsquo;t ask you to create an account or submit personal information to read the site. If you email us, we receive your email address and message and use them only to reply.</p>'
-                          '<h2>Analytics</h2><p>We may use Google Analytics to understand how visitors use the site. It collects information such as pages viewed, approximate location and device type using cookies.</p>'
+                          '<h2>Analytics</h2><p>We use Google Analytics to understand how visitors use the site. It collects information such as pages viewed, approximate location and device type using cookies.</p>'
                           '<h2>Advertising</h2><p>We may show ads from Google AdSense. Google and its partners use cookies to serve ads based on prior visits to this and other websites. '
                           'You can opt out of personalized advertising at <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</p>'
                           '<h2>Third-party content</h2><p>Images are loaded from Wikimedia Commons and fonts from Google Fonts, which may receive your IP address when your browser requests them.</p>'
